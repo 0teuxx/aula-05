@@ -2,8 +2,8 @@
 
 
 # conteudo
-
+   
 Api
 Interface com tkinter
 Funçoes
-Integraçao com git 
+Integraçao com git.

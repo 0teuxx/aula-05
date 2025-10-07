@@ -2,7 +2,7 @@
 
 import tkinter as tk
 from moedas import apiDollar
-
+#
 def dolar():
     cotacao = float(apiDollar())
     reais = float(valor.get())

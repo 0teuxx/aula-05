@@ -12,3 +12,5 @@ def apiDollar():
     #vai transformar um dicionario em python
     cotacao = json.loads(dados)
     return cotacao['USDBRL']['ask']
+
+#
